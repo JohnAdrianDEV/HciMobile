@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone">
+    <div class="screen">
+        <div>
+     <img src="Percentage.png" alt="" id="Percentage">
+     <a href="index.html" class="back-arrow"><</a>
+     <h1 class="brand">OWRANGE</h1>
+      <div class="wrapper">
+            <div class="wrapper-content">
+              <h1 class="welcome-back-wrapper-content">Get Started</h1>
+               <form action="homePage.html">
+                <div>
+                   <h6 class="fullname">Username</h6>
+                   <input type="text" name="" id="input-full-name" placeholder="Enter username" required style="text-align: center;">
+                </div>
+
+               <div>
+                <h6 class="sign-up-Email">Email</h6>
+                <input
+                type="email"
+                name=""
+                id="sign-up-input-email"
+                required
+                placeholder="Enter email"
+                style="text-align: center"
+                />
+               </div> 
+             
+               <div>
+                <h6 class="sign-up-Password">Password</h6>
+                <input
+                type="password"
+                name=""
+                id="input-sign-up-password"
+                placeholder="Enter password"
+                style="text-align: center"
+                required
+              />
+               </div>
+    
+              <button
+                type="button"
+                onclick="myFunction()"
+                id="show-hide-button"
+                >
+                Show
+              </button>
+
+              <br/>
+
+              <div class="sign-up-checkbox">
+                <input type="checkbox" name="" id="checkbox"required/><label
+                  for=""
+                  class="I-agree"
+                  >I agree to the processing of personal data</label
+                >
+              </div>
+
+              <div class="button">
+                  <button type= "submit" class="button-sign-in" target="_blank">
+                    SIGN UP
+                  </button>
+              </div>
+ 
+              <label for=""
+                ><hr style="width: 90px; float: right" />
+                <h6 style="text-align: center">
+                  sign in with
+                  <hr style="width: 90px; float: left" /></h6
+              ></label>
+           </form>
+        <div class="image-container">
+          <a href="https://www.tiktok.com/login">
+              <img src="tiktok.png" id="tiktok-logo"/ id="AppleLogo">
+          </a>
+          <a href="https://www.facebook.com/login/">
+             <img src="ff.png" id="facebook"/>
+          </a>
+            <a href="https://x.com/">
+                <img src="tw.png" alt="">
+            </a>
+        </div>
+
+            <div class="have-account">    
+                 <h6 class="Already-have-account">Already have an account?<a href="signIn.html" id="signup-bot-signin">Sign in</a></h6> 
+            </div>
+
+            </div>
+          </div>
+        </form>
+
+        <div class="notch">
+          <div class="camera"></div>
+          <div class="speaker"></div>
+        </div>
+        <img src="" alt="" />
+        <div class="home-bar"></div>
+      </div>
+    </div>
+
+
+    <script>
+      function myFunction() {
+        let passInput = document.getElementById('input-sign-up-password');
+        let Cbtn = document.getElementById('show-hide-button');
+
+        if (passInput.type === 'password') {
+          passInput.type = 'text';
+          Cbtn.textContent = 'Hide';
+        } else {
+          passInput.type = 'password';
+          Cbtn.textContent = 'Show';
+        }
+        }
+    </script>
+
+
+        <div class="notch">
+            <div class="camera"></div>
+            <div class="speaker"></div>
+        </div>
+          <img src="" alt="">
+        <div class="home-bar"></div>
+    </div>
+</div>
+</body>
+</html>

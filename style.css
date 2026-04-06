@@ -1,0 +1,603 @@
+body {
+        background: #ff0404;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+    .iphone {
+        width: 300px;
+        height: 600px;
+        background: #000;
+        border-radius: 50px;
+        border: 10px solid #333;
+        position: relative;
+        box-shadow: 0 0 30px rgba(0,0,0,0.8);
+        position: fixed;
+        
+
+    }
+    .screen {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, #fffdfa, #f6590a);
+        border-radius: 40px;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .notch {
+        width: 150px;
+        height: 30px;
+        background: #000;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+    .camera {
+        width: 10px;
+        height: 10px;
+        background: #222;
+        border-radius: 50%;
+        position: absolute;
+        top: 10px;
+        left: 20px;
+    }
+    .speaker {
+        width: 50px;
+        height: 5px;
+        background: #222;
+        border-radius: 5px;
+        position: absolute;
+        top: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .home-bar {
+        width: 100px;
+        height: 5px;
+        background: #ccc;
+        border-radius: 10px;
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .content {
+        color: rgb(251, 249, 249);
+        text-align: center;
+        margin-top: 100px;
+    }
+    /* percentage */
+    #Percentage {
+        width: 45px;
+        margin-left: 230px;
+    }
+    .back-arrow{
+        color: rgb(246, 234, 6);
+        text-decoration: none;
+        float: left;
+        margin-left: 20px;
+        background-color: #f75d04;
+        width: 20px;
+        text-align: center;
+        border-radius: 30px;
+    }
+    .brand{
+        color: orange;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        text-align: center;
+        font-size: 50px;
+        margin-top: 20px;
+    }
+    
+.screen h2{
+    text-align: center;
+    margin-top: 60px;
+    height: 45px;
+}
+.screen-h2-span-welco{
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgba(240, 127, 6, 0.965);
+    font-size:40px;
+}
+.screen-h2-span-me{
+   font-style: italic;
+   color: rgb(225, 255, 0);
+   font-size: 40px;
+}
+.screen p{
+    width: 170px;
+    text-align: center;
+     margin-left: 61px;
+}
+.button{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.button-sign-in{
+    margin-top: 26px;
+     padding: 10px 19px;
+    font-size: 14px;
+    font-weight: bold;
+    color:yellow;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+    background: linear-gradient(
+        to bottom,
+        #ec9f04 0%,
+        #e87706 50%,
+        #e1b589 100%
+    );
+    box-shadow:
+        inset 0 0px 5px rgba(255,255,255,0.6),
+        inset 0 -2px 8px rgba(0,0,0,0.2),
+        0 5px 15px rgba(255,120,0,0.5);
+}
+
+.button-sign-up{
+     margin-top: 20px;
+     padding: 10px 19px;
+    font-size: 14px;
+    font-weight: bold;
+    color:yellow;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+
+    background: linear-gradient(
+        to bottom,
+        #ec9f04 0%,
+        #e87706 50%,
+        #e1b589 100%
+    );
+    box-shadow:
+        inset 0 0px 5px rgba(255,255,255,0.6),
+        inset 0 -2px 8px rgba(0,0,0,0.2),
+        0 5px 15px rgba(255,120,0,0.5);
+}
+.wrapper{
+    background: #ff6f00;
+    height: 500px;
+    border-radius: 25px;
+}
+.welcome-back-wrapper-content{
+    color: yellow;
+    font-weight: bolder;
+   font-family: Tahoma;
+   font-size: 25px;
+   text-align: center;
+   padding-top: 15px;
+
+}
+.sign-in-Email{
+    padding-left: 25px;
+    font-size: 13px;
+    margin-bottom: 2px;
+    margin-top: -3px;
+}
+#input-email{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+.sign-up-Email{
+    padding-left: 25px;
+    font-size: 13px;
+    margin-bottom: 2px;
+   margin-top: 12px;
+}
+#sign-up-input-email{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+.sign-up-Password{
+    margin-top: 12px;
+    padding-left: 25px;
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+#input-sign-up-password{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+.sign-in-Password{
+    margin-top: 20px;
+    padding-left: 25px;
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+#input-password{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+.fullname{
+     padding-left: 25px;
+    font-size: 13px;
+    margin-bottom: 2px;
+    margin-top: -3px;
+}
+#input-full-name{
+     margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+#show-hide-button{
+    margin-left:240px;
+    margin-top: 3px;
+    font-size: 10px;
+    border-radius: 5px;
+    border: none;
+}
+#sign-in-show-hide-button{
+    margin-left:240px;
+    margin-top: 3px;
+    font-size: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 25px;
+
+}
+.Remember-me{
+    font-size: 12px;
+}
+.I-agree{
+    font-size: 12px;
+    height: -4px;
+}
+.sign-up-checkbox{
+    margin-top: -11px;
+    margin-bottom: -13px;
+    margin-left: 3px;
+}
+.sign-in-checkbox{
+    margin-bottom: -9px;
+    margin-left: 3px;
+}
+#checkbox{
+   margin-top: 25px;
+   width: 14px;
+   margin-right: 5px;
+}
+input[type="checkbox"] {
+  width: 20px;
+  height: 14px;
+  margin-bottom: -2px;
+  border-radius: 50%;
+  border: 2px solid #fafe01;
+  appearance: none; /* Removes default box */
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+input[type="checkbox"]:checked {
+  background-color: #fdfd00;
+}
+
+.forgot-password-link{
+    font-size: 12px;
+    text-decoration: none;
+    margin-left: 80px;
+    font-weight: bold;
+    color: blue;
+}
+.image-container {  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-right: 15px;
+  margin-top: -4px;
+}
+
+.image-container img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-bottom: -5px;
+  
+}
+.dont-have-account{
+    text-align: center;
+}
+.Already-have-account{
+    text-align: center;
+}
+.dont-have-account a{
+    text-decoration: none;
+    font-size: 12px;
+    margin-left:3px;
+}
+.have-account{
+    margin-top: -10px;
+    
+}
+.Already-have-account a{
+    text-decoration: none;
+    font-size: 12px;
+    margin-left:3px;
+}
+.forgot-password-container{
+  background-color: #e26900;
+  display: flex;
+  justify-content: center;
+  height: 360px; 
+  border-radius: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 50px;
+  margin-bottom: 100px;
+  text-align: center;
+}
+#forgot-exclamation{
+    width: 90px;
+    margin-bottom: 30px;
+    align-items: center;
+    align-content: center;
+    margin-top: 10px;
+    margin-bottom: -50px;
+}
+.forgot-password{
+    color: yellow;
+    font-size: 15px;
+    margin-top: 50px;
+    margin-bottom: -9px;
+}
+#forgot-password-paragraph{
+    font-size: 12px;
+    text-align: center;
+    width:230px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 50px;
+    margin-top: 20px;
+    font-weight: bolder;
+}
+.forgot-email{
+  margin-right: 68px;
+  margin-top: 20px;
+  margin-bottom: -3px;
+  font-size: 13px;
+  margin-left: -110px;
+}
+#forgot-input-email{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+.Reset-password-container{
+   background: #ff6f00;
+  display: flex;
+  justify-content: center;
+  height: 350px; 
+  border-radius: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 50px;
+  margin-bottom: 100px;
+  text-align: center;
+}
+#Reset-exclamation{
+    width: 90px;
+    align-items: center;
+    align-content: center;
+    margin-top: 10px;
+    margin-bottom: -25px;
+}
+#Reset-password{
+    color: yellow;
+    font-size: 15px;
+    margin-top: 50px;
+    margin-bottom: -9px;
+}
+#Reset-password-paragraph{
+    font-size: 12px;
+    text-align: center;
+    width:230px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 50px;
+    margin-top: 20px;
+    font-weight: bolder;
+}
+.New-password{
+  margin-right: 40px;
+  margin-top: 20px;
+  margin-bottom: -3px;
+  font-size: 13px;
+  margin-left: -84px;
+}
+.Confirm-password{
+  margin-right: 40px;
+  margin-top: 20px;
+  margin-bottom: -3px;
+  font-size: 13px;
+  margin-left: -65px;
+
+}
+#input-new-password{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+#input-confirm-password{
+    margin-left: 20px;
+    width: 255px;
+    height: 25px;
+    border-radius: 30px;
+    border: none;
+}
+#submit-button{
+    margin-top: 20px;
+     padding: 10px 19px;
+    font-size: 14px;
+    font-weight: bold;
+    color:yellow;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+    background: linear-gradient(
+        to bottom,
+        #ec9f04 0%,
+        #e87706 50%,
+        #e1b589 100%
+    );
+    box-shadow:
+        inset 0 0px 5px rgba(255,255,255,0.6),
+        inset 0 -2px 8px rgba(0,0,0,0.2),
+        0 5px 15px rgba(255,120,0,0.5);
+}
+.homepage-wrapper p{
+   background-color: #000;
+
+}
+.top-homepage-wrapper{
+    background-color: #cf5f09;
+    height: 10px;
+    margin-top: 50px;
+    width: 300px;
+    position: fixed;
+    margin-top: 60px;
+}
+.feed-wrapper{
+    background: #ff6f00;
+    height: 550px;
+    margin-top: 55px;
+    width: 300px;
+    margin-top: 60px;
+    color: white;
+    
+
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+    scrollbar-color: rgb(255, 30, 0) transparent;
+    
+
+}
+.feed-wrapper::-webkit-scrollbar-thumb{
+    background: #ff9800;
+    border-radius: 10px;
+}
+.homepage-brand{
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        text-align: center;
+        color: orange;
+        font-size: 28px;
+        margin-bottom: -40px;
+        margin-top: -60px;
+        width: 300px;
+        margin-left: px;       
+    }
+.homepage-profile{
+    width: 60px;
+    border-radius: 60px;
+    height: 60px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+#homePage-img-3lines{
+    float: right;
+    width: 30px;
+    margin-left: -55px;
+    margin-top: 50px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+#feed-wrapper-3dots{
+    float: right;
+    width: 20px;
+    margin-left: -60px;
+    margin-top: -63px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+.content-wrapper{
+    background: rgb(220, 232, 1);
+    height: 185px;
+    width: 300px;
+    overflow: hidden;
+    margin-top: -8px;
+
+}
+#image-1{ 
+    margin: 3px 3px 3px 3px;
+    height: 180px;
+    width: 188px;
+    margin-right: -3px;
+    margin-bottom: 8px;
+    margin-top: -5px;
+
+}
+#image-2{
+    height: 90px;
+    width: 91px;
+    margin-top: 2px;
+    margin-bottom: 98px;
+    margin-left: 1%;
+}
+#image-3{
+    height: 90px;
+    width: 91px;
+    margin-left: 195px;
+    margin-top: -102px;
+    margin-bottom: 175px;
+}
+.first-profile-feed{
+    margin-top: -12px;
+}
+.toolbar{
+    position: fixed;
+    margin-top: 443px;
+    height: 60px;
+    width: 300px;
+    background: #000;
+    border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+.toolbar-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-right: 15px;
+  margin-top: 10px;
+
+}
+
+.toolbar-image-container img {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  margin-bottom: -5px;
+  
+}
